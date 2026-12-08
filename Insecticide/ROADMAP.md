@@ -13,7 +13,19 @@ INSECTICIDE aims to become a playable, original insect-themed RTS inspired by Re
 
 ## Approved implementation tasks
 
-No implementation tasks are approved at handover. Begin a proposed milestone only when the user authorizes its scope.
+CP01 through CP05 are approved for sequential implementation. Other proposed milestones await approval.
+
+| Checkpoint | Scope | Status |
+|---|---|---|
+| CP01 | Shared ScriptableObject definitions for units, buildings, weapons, factions and resources | Implemented, isolated compile passed |
+| CP02 | Player identity, factions, teams, relationships and entity registration | Implemented, isolated compile passed |
+| CP03 | Health, armour, damage types, healing and death events | Implemented, isolated compile passed |
+| CP04 | Single-click selection, drag-box selection, multi-selection and indicators | Implemented, isolated compile passed |
+| CP05 | Ground navigation, destinations, rotation and stopping | Implemented, isolated compile passed |
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for dependencies, setup, validation and resume steps.
+
+This session closed with CP01–CP05 implemented and isolated compilation verified. Full Unity batch compilation is blocked by missing companion code for `WaspEnemy.cs`, and runtime validation remains pending. The next session starts by locating the original Wasp companion source or a compatible assembly, restoring its dependencies, and rerunning the batch compile. CP06 has not started.
 
 ## Proposed features and outstanding improvements
 

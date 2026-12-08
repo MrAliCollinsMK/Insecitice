@@ -10,6 +10,7 @@ INSECTICIDE is an original insect-themed real-time strategy game inspired by Red
 - Compile and verify each implementation before declaring success. For runtime changes, exercise the feature in Play Mode where possible and check the Unity console. Record what was verified, how it was verified, and anything that could not be verified.
 - Update the project documentation after every significant implementation. Record concrete changes, verification results, and unresolved issues in DEVELOPMENT.md. Update ROADMAP.md when milestone or approval status changes.
 - Maintain a strict £0 additional expenditure policy.
+- At startup, check the latest session checkpoint in DEVELOPMENT.md for unresolved blockers and the exact resume step. Confirm the current state before continuing.
 
 ## Development conventions
 
